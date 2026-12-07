@@ -15,7 +15,7 @@ export const experience: ExperienceItem[] = [
     role: "Financial Analyst Intern",
     company: "City of Modesto",
     location: "Modesto, CA",
-    period: "May 2024 - Aug 2024",
+    period: "Mar 2024 - Sep 2024",
     bullets: [
       "Analyzed monthly budget-to-actual performance for 10 departments within a $228.6M General Fund using SQL and Excel, identifying $1.3M in unfavorable spending variances and preparing corrective-action summaries for managers.",
       "Reconciled 300+ accounts, catching $420K in misclassified or duplicate transactions before month-end close.",
@@ -27,7 +27,7 @@ export const experience: ExperienceItem[] = [
     role: "Admissions Data Analyst",
     company: "California State University, Stanislaus",
     location: "Turlock, CA",
-    period: "Dec 2023 - Aug 2024",
+    period: "Nov 2023 - Sep 2024",
     bullets: [
       "Analyzed application data from student populations worldwide using SQL and Excel.",
       "Led outreach campaigns using predictive analytics, driving a 10% Spring 2024 enrollment increase above target.",
